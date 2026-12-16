@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Forgotten Testament — Online Lore Codex &amp; Storybook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="subbar">
+    <div class="subbar-inner">
+      <a href="../index.html" class="subbar-link">← Back to Main Website</a>
+      <div class="subbar-actions">
+        <a href="../index.html#waitlist">Playtest Waitlist</a>
+        <a href="https://github.com/sponsors/mr-duyms" target="_blank" rel="noopener">Support / Sponsors</a>
+        <a href="https://github.com/mr-duyms/Project-Forgotten-Testament" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="crest" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <circle cx="12" cy="12" r="9" />
+          <polygon points="12,6.5 14.5,12 12,17.5 9.5,12" fill="currentColor" stroke="none" />
+        </svg>
+      </div>
+      <div>
+        <h1 id="codex-title">Project Forgotten Testament</h1>
+        <p id="codex-subtitle">Public Lore Codex &amp; Living Storybook</p>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="search-wrap">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search cast, story beats, lore, quotes..."
+          aria-label="Search codex"
+        />
+      </div>
+
+      <div class="pill-group" role="group" aria-label="Game filter">
+        <button class="pill active" data-game-filter="All">All</button>
+        <button class="pill" data-game-filter="Game 1">Game 1</button>
+        <button class="pill" data-game-filter="Game 2">Game 2</button>
+        <button class="pill" data-game-filter="Game 3">Game 3</button>
+      </div>
+
+      <select id="status-filter" class="select-control" aria-label="Status filter">
+        <option value="All">All Statuses</option>
+        <option value="Locked">Locked</option>
+        <option value="Draft">Draft</option>
+        <option value="Proposal">Proposal</option>
+      </select>
+
+      <button id="btn-export-md" class="btn btn-primary" type="button">Export .md</button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <aside class="nav-rail" aria-label="Codex sections">
+      <button class="nav-item active" data-tab="characters">
+        <span class="nav-label">Characters</span>
+        <span id="count-characters" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="storybook">
+        <span class="nav-label">Storybook &amp; Beats</span>
+        <span id="count-storybook" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="world">
+        <span class="nav-label">World &amp; Biomes</span>
+        <span id="count-world" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="lore">
+        <span class="nav-label">Lore &amp; Creatures</span>
+        <span id="count-lore" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="relationships">
+        <span class="nav-label">Relationship Web</span>
+        <span id="count-relationships" class="nav-count">0</span>
+      </button>
+      <button class="nav-item" data-tab="threads">
+        <span class="nav-label">Open Threads</span>
+        <span id="count-threads" class="nav-count">0</span>
+      </button>
+
+      <div class="rail-footer">
+        <div class="rail-rule-card">
+          <h3>World Compass</h3>
+          <p id="world-setting-blurb">100% original First-Age mythic fantasy. Pure Magic-Tech (bronze &amp; stone, zero gears/steam).</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <section id="browser-pane" class="browser-pane" aria-label="Entries list"></section>
+      <section id="detail-pane" class="detail-pane" aria-label="Entry inspector"></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

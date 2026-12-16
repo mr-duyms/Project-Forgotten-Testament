@@ -1,0 +1,98 @@
+[
+  {
+    "id": "zone_cradle_isle",
+    "order": 0,
+    "name": "Cradle Isle",
+    "biomeType": "Tutorial / Test Island",
+    "unlockBeat": "beat_g1_01",
+    "sightlines": "Looks directly across turquoise surf toward The First Vale cove, with distant Cedar Woods, Ember Crags glow, snowy Watcher's Peak, and The Cloud Spire silhouettes on the horizon.",
+    "summary": "A sunlit coastal island offshore from The First Vale. Built first in UE 5.9 as the self-contained vertical-slice testbed for movement, combat, herbs, Grace, and mobs.",
+    "gameplayFocus": "Run, variable jump, double jump, crouch-walk, roll-jump, classic ledge grab, 2 melee moves + Ground Slam, floating Watcher Relics, 3-hit + Ancient Life-Herbs, 1 Grace Well, Tier 1 & Tier 2 mobs, and 1 Divine Grace bridge gate.",
+    "residentsOrThreats": "Hero & Younger Brother (opening), Sidekick landing crater, Loyal Fairy-Kin around Ancient Life-Herbs & Standing Stones, plus scattered Tier 1 Corrupted Fairy-Kin & 1 Tier 2 Bronze Automaton Suit.",
+    "status": "Locked"
+  },
+  {
+    "id": "zone_first_vale",
+    "order": 1,
+    "name": "The First Vale",
+    "biomeType": "Hub — Opening Village & Cove",
+    "unlockBeat": "beat_g1_02",
+    "sightlines": "Natural mountain framing reveals every biome corridor around the horizon so players always see where they are going.",
+    "summary": "Warm green coastal valley of stone-and-woven cottages, olive groves, Love Interest's Ancient Life-Herb garden and mending bench, the Oldest Elder's hearth, and the stone causeway linking back to Cradle Isle.",
+    "gameplayFocus": "Safe hub base, Codex Relic-mending unlocks, Life-Herb refills, Relic trading, Spirit Trial challenges, and Divine Grace shrine.",
+    "residentsOrThreats": "Love Interest, The Oldest Elder, Boastful Village Scout, Earth-Spirit Relic Collector, and Loyal Fairy-Kin tending the valley gardens (raided in Act I by Arvad).",
+    "status": "Locked"
+  },
+  {
+    "id": "zone_sunlit_shore",
+    "order": 2,
+    "name": "Sunlit Shore & Sunken Pillars",
+    "biomeType": "1. Beach Open Corridor",
+    "unlockBeat": "beat_g1_03",
+    "sightlines": "Turquoise coves, golden sand, broken carved-bronze and marble Watcher arches rising out of the surf, pointing inward toward the Giant Cedars.",
+    "summary": "Forgiving first mainland Open Corridor where sky-raid wreckage washed ashore and Tier 1 scavengers frantically gather Watcher Relics for the Fading Watcher.",
+    "gameplayFocus": "Gentle slope roll-jumps, floating Relic trails along cliff edges, Tier 1 scavengers, and an optional high marble-arch route.",
+    "residentsOrThreats": "Tier 1 Corrupted Fairy-Kin swarming and scavenging Relics; coastal water hazards.",
+    "status": "Locked"
+  },
+  {
+    "id": "zone_cedar_woods",
+    "order": 3,
+    "name": "The Giant Cedar Woods",
+    "biomeType": "2. Forest Open Corridor",
+    "unlockBeat": "beat_g1_04",
+    "sightlines": "Skyscraper-scale First-Age Giant Trees towering over mossy ravines, marred by fresh giant logging scars pointing toward the Ember Crags.",
+    "summary": "Colossal ancient cedar forest inspired by the Book of Giants (4Q530). Climbable canopy limbs form high/low platforming routes, while giant axe-marks warn of what is coming.",
+    "gameplayFocus": "Vertical canopy & root-bridge upper routes, Swift Grace Well speed runs along giant cedar logs, Tier 2 bronze-suited patrols.",
+    "residentsOrThreats": "Tier 2 Bronze Automaton Suits guarding Relic caches; Arvad's logging scouts; The Scribe-Prophet Standing Stone encounter.",
+    "status": "Locked"
+  },
+  {
+    "id": "zone_verdant_gorge",
+    "order": 4,
+    "name": "The Verdant Gorge",
+    "biomeType": "3. Jungle Open Corridor",
+    "unlockBeat": "beat_g1_05",
+    "sightlines": "Steep emerald canyon walls dripping with waterfalls and overgrown carved Watcher masonry, framing smoke plumes rising from the Ember Crags ahead.",
+    "summary": "Lush canyon biome where Hero unlocks ranged Radiant Light Bolts and faces his first full Tier 3 Nephilim gatekeeper.",
+    "gameplayFocus": "Wide canyon jumps, wet-cliff ledge-grab climbs, Radiant Grace Well switch puzzles (Radiant Light Bolts), and Tier 3 Nephilim pattern mini-boss.",
+    "residentsOrThreats": "Rampaging Nephilim mini-boss, Tier 1/2 ambushes, lurking water spirits.",
+    "status": "Locked"
+  },
+  {
+    "id": "zone_ember_crags",
+    "order": 5,
+    "name": "The Ember Crags",
+    "biomeType": "4. Lava / Forge Open Corridor",
+    "unlockBeat": "beat_g1_06",
+    "sightlines": "Volcanic basalt chasms lit by glowing rivers of molten bronze pouring into rune-carved molds—visibly feeding the climb toward snowy Watcher's Peak.",
+    "summary": "The Watchers' pure Magic-Tech foundry (zero gears, steam, or coal furnaces—pure carved stone channels and molten rune-bronze) where Tier 2 Automaton Suits are cast.",
+    "gameplayFocus": "Precision platforming over heat vents, Might Grace Well smashing cracked bronze seals, heavier Tier 2 packs + Lesser Fallen Watcher lieutenant.",
+    "residentsOrThreats": "Bronze Automaton Suit patrols, Fallen Watcher forge-lieutenant, evil Tier 1 Mockery-Wretches & Tier 2 Defiler-Idols, and early Grace-Siphon test rigs.",
+    "status": "Locked"
+  },
+  {
+    "id": "zone_frost_ridge",
+    "order": 6,
+    "name": "Watcher's Frost Ridge",
+    "biomeType": "5. Snow Open Corridor",
+    "unlockBeat": "beat_g1_07",
+    "sightlines": "Alpine ice switchbacks climbing Watcher's Peak with The Cloud Spire hanging directly overhead in sunlit storm clouds.",
+    "summary": "High alpine ridge beneath Watcher's Peak where Hero catches a heartbreaking glimpse of his changing younger brother before ascending to the sky citadel.",
+    "gameplayFocus": "High-speed momentum slides and roll-jump gaps, frozen cascade climbs, snow-rimmed upper shortcuts, and the final Divine Grace gate.",
+    "residentsOrThreats": "Frost-armored Tier 2 suits, evil Mockery-Spawn patrols, Jötunn-scale hazards, wind gusts.",
+    "status": "Locked"
+  },
+  {
+    "id": "zone_cloud_spire",
+    "order": 7,
+    "name": "The Cloud Spire",
+    "biomeType": "Endgame — Sky Citadel",
+    "unlockBeat": "beat_g1_08",
+    "sightlines": "360-degree panorama looking down across the entire connected world—from Cradle Isle and The First Vale to the Ember Crags.",
+    "summary": "A shattered floating bronze-and-marble celestial citadel suspended in storm clouds above Watcher's Peak—wreckage from the war in the sky repurposed as the Fading Watcher's Grace-Siphon seat.",
+    "gameplayFocus": "Pure aerial platforming across drifting Watcher masonry, Divine Grace wind/light bridges, and the final showdown against Arvad & the Fading Watcher.",
+    "residentsOrThreats": "Arvad the Cedar-Breaker, The Fading Watcher, elite Defiler-Idols & Bronze Automaton guards.",
+    "status": "Locked"
+  }
+]

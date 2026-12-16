@@ -1,0 +1,28 @@
+name: Lore, Naming & Mechanics Feedback
+description: Share thoughts on character naming rules, First-Age worldbuilding, or 3D platforming mechanics.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Our Living Knowledge Base and Lore Codex are open for community feedback while Hero & Sidekick's final names and Vertical Slice polish are underway.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Feedback Area
+      options:
+        - Hero & Sidekick Naming (1-syllable + 2-syllable duo)
+        - Cast, Voice Tone & Story Beats
+        - World Biomes & Pure Magic-Tech Rules
+        - Platforming, Combat & Grace Wells
+        - Website or Lore Codex Suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Your Feedback or Suggestion
+      placeholder: "Share your thoughts here..."
+    validations:
+      required: true

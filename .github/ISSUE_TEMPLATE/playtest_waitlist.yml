@@ -1,0 +1,74 @@
+name: Closed Playtest Waitlist
+description: Request early access to the Project Forgotten Testament vertical slice demo (Cradle Isle + The First Vale).
+title: "[Playtest Waitlist] "
+labels: ["playtest-waitlist"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome! We are preparing our playable vertical slice demo (**Cradle Isle** + **The First Vale**) in Unreal Engine 5.9.
+        Fill out the quick form below to join the closed playtest waitlist. *Please do not share private emails or sensitive personal info here, as GitHub Issues are public.*
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Primary Platform / OS
+      options:
+        - Windows 11 (PC)
+        - Windows 10 (PC)
+        - Steam Deck / Linux (Proton)
+    validations:
+      required: true
+  - type: dropdown
+    id: controller
+    attributes:
+      label: Preferred Input
+      options:
+        - DualSense / PlayStation Controller
+        - Xbox / XInput Controller
+        - Mouse & Keyboard
+        - Steam Deck Built-in Controls
+    validations:
+      required: true
+  - type: dropdown
+    id: gpu
+    attributes:
+      label: GPU / Hardware Tier
+      options:
+        - Entry / Integrated (GTX 1650 / Steam Deck / Iris)
+        - Mid-Range (RTX 2060 - RTX 3060 / RX 6600)
+        - High-End (RTX 3070 - RTX 4080+ / RX 7800+)
+        - Prefer not to say
+    validations:
+      required: true
+  - type: input
+    id: favorites
+    attributes:
+      label: Favorite 3D Action-Platformers
+      description: What movement feel or camera qualities do you love most?
+      placeholder: "e.g., A Hat in Time, Spyro Reignited, Super Mario Odyssey"
+    validations:
+      required: false
+  - type: checkboxes
+    id: focus
+    attributes:
+      label: What would you most like to help test?
+      options:
+        - label: Core movement feel (jump arc, ledge grab, roll-jump, camera)
+        - label: Melee combat & Grace Well pacing
+        - label: Lore Codex, characters & dialogue tone
+        - label: Accessibility, UI readability & frame-rate stability
+  - type: checkboxes
+    id: alerts
+    attributes:
+      label: Launch & Crowdfunding Notifications
+      options:
+        - label: Notify me on GitHub when the closed playtest opens
+        - label: Notify me when the Free Public Demo, Steam Page, or Kickstarter launches
+  - type: input
+    id: handle
+    attributes:
+      label: Discord / Social Handle (Optional)
+      description: Optional handle if you'd like to be pinged off-GitHub. Leave blank to be contacted via @mention here.
+      placeholder: "@username"
+    validations:
+      required: false

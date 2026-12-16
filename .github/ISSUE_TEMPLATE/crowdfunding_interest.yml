@@ -1,0 +1,42 @@
+name: Kickstarter, Free Demo & Steam Alerts
+description: Get notified when the Steam Store page, Steam Next Fest demo, or digital-first Kickstarter goes live.
+title: "[Launch Alert] "
+labels: ["launch-alert"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Want a ping when **Project Forgotten Testament** hits **Steam Coming Soon**, drops its **Free Public Demo**, or opens its **digital-first Kickstarter**?
+        Submit this quick alert ticket and we'll tag all followers at every major milestone.
+  - type: dropdown
+    id: preferred_platform
+    attributes:
+      label: Preferred Platform at Launch
+      options:
+        - PC (Steam)
+        - Steam Deck
+        - PC (Epic Games Store / itch.io)
+        - PlayStation 5
+        - Xbox Series X|S
+        - Nintendo Switch 2
+    validations:
+      required: true
+  - type: checkboxes
+    id: alert_types
+    attributes:
+      label: Which milestones should we ping you for?
+      options:
+        - label: Steam Store "Coming Soon" Page Live
+        - label: Free Public Vertical Slice Demo (Steam Next Fest / itch.io)
+        - label: Digital-First Kickstarter / BackerKit Pre-Launch
+        - label: Digital Art & First-Age Lore Book Release
+        - label: Original Soundtrack Release
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything you'd love to see in the demo or supporter tiers?
+      placeholder: "Optional thoughts on reward tiers, demo features, or platform priorities..."
+    validations:
+      required: false

@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Forgotten Testament — Original First-Age 3D Action-Platformer</title>
+  <meta name="description" content="Project Forgotten Testament is an original sunlit mythic-fantasy 3D action-platformer in Unreal Engine 5.9. Explore the living Lore Codex, devlog, crowdfunding roadmap, and closed playtest waitlist." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 5v14M5 12h14" opacity="0.45" />
+            <polygon points="12,7 14.5,12 12,17 9.5,12" fill="currentColor" stroke="none" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">Project Forgotten Testament</div>
+          <div class="brand-sub">First-Age Chronicle · UE 5.9</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#world">The World</a>
+        <a href="#codex">Knowledge Base</a>
+        <a href="#devlog">Vertical Slice</a>
+        <a href="#support">Crowdfunding</a>
+        <a href="#waitlist">Playtest</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="./codex/index.html" class="btn btn-secondary btn-sm">Lore Codex</a>
+        <a href="#waitlist" class="btn btn-primary btn-sm">Join Waitlist</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#world">First-Age World &amp; Atlas</a>
+      <a href="#codex">Interactive Knowledge Base</a>
+      <a href="#devlog">Vertical Slice Devlog</a>
+      <a href="#support">Crowdfunding &amp; Steam Roadmap</a>
+      <a href="#waitlist">Closed Playtest Waitlist</a>
+      <a href="./codex/index.html">Open Full Lore Codex →</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="folio-kicker">Unreal Engine 5.9 · Original Commercial Indie IP</span>
+          <h1 class="hero-title">Before the Waters Rose, Light Walked in <em>Bronze</em>.</h1>
+          <p class="hero-copy">
+            <strong>Project Forgotten Testament</strong> is a sunlit hub-world 3D action-platformer built on tight classic jump feel, tactile Bronze Hammer combat, pure Magic-Tech traversal, and an original pre-Flood mythic world—following a stoic, silent older brother and a sharp-tongued angel crammed inside a boy's cobbled lantern.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#waitlist" class="btn btn-primary">Join Closed Playtest Waitlist</a>
+            <a href="./codex/index.html" class="btn btn-secondary">Explore Living Lore Codex →</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <div id="stat-regions" class="stat-value">17 Regions</div>
+              <div class="stat-label">Seamless Overworld</div>
+            </div>
+            <div class="stat-box">
+              <div id="stat-codex" class="stat-value">35+ Entries</div>
+              <div class="stat-label">Public Lore Codex</div>
+            </div>
+            <div class="stat-box">
+              <div id="stat-waitlist" class="stat-value">Open</div>
+              <div class="stat-label">Playtest Waitlist</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-plate">
+          <div class="plate-header">
+            <div class="plate-tabs" role="tablist" aria-label="Character showcase">
+              <button class="plate-tab active" type="button" data-plate="hero">Hero</button>
+              <button class="plate-tab" type="button" data-plate="sidekick">Sidekick</button>
+              <button class="plate-tab" type="button" data-plate="hero-sheet">Hero Sheet</button>
+              <button class="plate-tab" type="button" data-plate="sidekick-sheet">Sidekick Sheet</button>
+            </div>
+            <span class="plate-badge">Plate I · Locked Concept</span>
+          </div>
+
+          <div id="plate-stage" class="plate-stage" title="Click to inspect full artwork">
+            <img id="plate-img" src="assets/hero_portrait.png" alt="Hero — The Mute Stoic Older Brother concept art" />
+          </div>
+
+          <div class="plate-caption">
+            <div id="plate-title" class="plate-caption-title">Hero — The Mute Stoic Older Brother</div>
+            <p id="plate-quote" class="plate-caption-quote">[Silent] Adjusts Sidekick's crooked bronze rim with two fingers, gives a single calm nod, and steps toward the cliff edge.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four Architectural Pillars -->
+    <section class="section section-limestone">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Design Monograph</span>
+          <h2 class="section-title">Four Pillars of the First Age</h2>
+          <p class="section-lead">Every mechanic, enemy silhouette, and architectural vista is built around readable movement, clean mythos, and guilt-free stylized action.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-num">
+              <span>PILLAR I</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 18l7-12 7 12H5z"/></svg>
+              </span>
+            </div>
+            <h3>Platforming First</h3>
+            <p>Input-buffered jumps, apex hang-time, crouch-vault roll-jumps, classic ledge grabs, and crisp Ground Slams—movement proves itself before anything else.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-num">
+              <span>PILLAR II</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/></svg>
+              </span>
+            </div>
+            <h3>Pure Magic-Tech</h3>
+            <p>Carved hammered bronze, sacred basalt, alabaster ceramic, and luminous rune-energy. Zero clockwork gears, rivets, exhaust pipes, or steam.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-num">
+              <span>PILLAR III</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M12 4v16"/></svg>
+              </span>
+            </div>
+            <h3>Silence × Banter</h3>
+            <p>Hero speaks zero words in Game 1, letting his steady nods bounce off Sidekick—a proud celestial herald stuck inside a boy's cobbled lantern.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-num">
+              <span>PILLAR IV</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/></svg>
+              </span>
+            </div>
+            <h3>Sunlit First-Age Lore</h3>
+            <p>Drawing from pre-Flood folklore and ancient Watcher legends—featuring towering Giant Cedars, Firstborn bloodlines, and zero preaching.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive World Atlas -->
+    <section id="world" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Cartography &amp; Open Corridors</span>
+          <h2 class="section-title">Explore the First-Age World</h2>
+          <p class="section-lead">From coastal <strong>Cradle Isle</strong> and <strong>The First Vale</strong> up through five mainland Open Corridors to <strong>The Cloud Spire</strong>. Select a region below to inspect its live Codex data.</p>
+        </div>
+
+        <div class="atlas-grid">
+          <div>
+            <div id="biome-pills" class="biome-pills" role="tablist" aria-label="World regions"></div>
+            <article class="biome-card">
+              <span id="biome-type" class="biome-type">Tutorial / Test Island</span>
+              <h3 id="biome-name">Cradle Isle</h3>
+              <p id="biome-summary">Loading world entry from Knowledge Base...</p>
+              <div class="biome-meta-list">
+                <div class="biome-meta-item">
+                  <strong>Sightlines &amp; Horizon</strong>
+                  <span id="biome-sightlines">—</span>
+                </div>
+                <div class="biome-meta-item">
+                  <strong>Gameplay Focus</strong>
+                  <span id="biome-gameplay">—</span>
+                </div>
+                <div class="biome-meta-item">
+                  <strong>Residents &amp; Threats</strong>
+                  <span id="biome-residents">—</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="map-frame">
+            <img id="world-map-img" src="assets/world_map_topdown.png" alt="Project Forgotten Testament First-Age Top-Down World Map across 17 regions" />
+            <div class="map-caption">
+              <span><strong>17 Seamless Regions</strong> · 100 Divine Grace · 2,000 Relics · 4 Bosses</span>
+              <button id="zoom-map-btn" class="btn btn-secondary btn-sm" type="button">Inspect Map</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Knowledge Base Portal -->
+    <section id="codex" class="section section-limestone">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Public Knowledge Base</span>
+          <h2 class="section-title">The Living Lore Codex &amp; Storybook</h2>
+          <p class="section-lead">Read the complete world bible online—browse character voice personas, Game 1–3 story beats, creature tiers, relationship webs, and open community naming threads.</p>
+        </div>
+
+        <div class="codex-grid">
+          <a href="./codex/index.html#characters" class="codex-tile">
+            <div>
+              <div class="codex-tile-top">
+                <span class="mono" style="font-size:0.75rem;color:var(--bronze);">SECTION 01</span>
+                <span id="kb-count-characters" class="codex-count">11 Profiles</span>
+              </div>
+              <h3>Cast &amp; Voice Personas</h3>
+              <p>Full bios, silent acting beats, vocal palettes, trilogy arcs, and hero/sidekick name shortlists.</p>
+            </div>
+            <span class="codex-link">Open Cast Profiles →</span>
+          </a>
+
+          <a href="./codex/index.html#storybook" class="codex-tile">
+            <div>
+              <div class="codex-tile-top">
+                <span class="mono" style="font-size:0.75rem;color:var(--bronze);">SECTION 02</span>
+                <span id="kb-count-beats" class="codex-count">10 Beats</span>
+              </div>
+              <h3>Storybook &amp; Beat Sheet</h3>
+              <p>Act I–V narrative progression from Cradle Isle sky-fall to Watcher's Peak and the trilogy horizon.</p>
+            </div>
+            <span class="codex-link">Read Story Beats →</span>
+          </a>
+
+          <a href="./codex/index.html#world" class="codex-tile">
+            <div>
+              <div class="codex-tile-top">
+                <span class="mono" style="font-size:0.75rem;color:var(--bronze);">SECTION 03</span>
+                <span id="kb-count-world" class="codex-count">8 Story Zones</span>
+              </div>
+              <h3>World &amp; Open Corridors</h3>
+              <p>Sightlines, platforming challenges, and biome inhabitants across every mainland corridor.</p>
+            </div>
+            <span class="codex-link">Explore Biomes →</span>
+          </a>
+
+          <a href="./codex/index.html#lore" class="codex-tile">
+            <div>
+              <div class="codex-tile-top">
+                <span class="mono" style="font-size:0.75rem;color:var(--bronze);">SECTION 04</span>
+                <span id="kb-count-lore" class="codex-count">12 Entries</span>
+              </div>
+              <h3>Lore, Magic-Tech &amp; Mobs</h3>
+              <p>Fading Grace, Firstborn bloodlines, Loyal vs. Corrupted Fairy-Kin, Bronze Suits, and Mockery-Spawn.</p>
+            </div>
+            <span class="codex-link">Browse Lore Entries →</span>
+          </a>
+
+          <a href="./codex/index.html#relationships" class="codex-tile">
+            <div>
+              <div class="codex-tile-top">
+                <span class="mono" style="font-size:0.75rem;color:var(--bronze);">SECTION 05</span>
+                <span class="codex-count">Interactive Graph</span>
+              </div>
+              <h3>Relationship Web</h3>
+              <p>Trace how Hero's silent resolve collides with Sidekick's duty, Love Interest, and the kidnapped brother.</p>
+            </div>
+            <span class="codex-link">Inspect Connections →</span>
+          </a>
+
+          <a href="./codex/index.html#threads" class="codex-tile">
+            <div>
+              <div class="codex-tile-top">
+                <span class="mono" style="font-size:0.75rem;color:var(--bronze);">SECTION 06</span>
+                <span id="kb-count-threads" class="codex-count">9 Open Threads</span>
+              </div>
+              <h3>Open Design Threads</h3>
+              <p>Weigh in on Hero &amp; Sidekick final names, Bronze Hammer weapon feel, and open worldbuilding questions.</p>
+            </div>
+            <span class="codex-link">View Open Threads →</span>
+          </a>
+        </div>
+
+        <div style="margin-top:1.7rem;display:flex;flex-wrap:wrap;gap:0.85rem;align-items:center;">
+          <a href="./codex/index.html" class="btn btn-teal">Launch Full Interactive Codex</a>
+          <a href="https://github.com/mr-duyms/Project-Forgotten-Testament/tree/main/knowledge-base" class="btn btn-secondary" target="_blank" rel="noopener">Browse Markdown Knowledge Base on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vertical Slice Devlog -->
+    <section id="devlog" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Active UE 5.9 Greybox Prototype</span>
+          <h2 class="section-title">Vertical Slice Progress (Before Stylized Art)</h2>
+          <p class="section-lead">We believe in proving crisp jump arcs, ledge grabs, and combat flow in clean greybox geometry before painting final worlds. Engine source code stays private while the vertical slice is built.</p>
+        </div>
+
+        <div class="devlog-grid">
+          <article class="shot-card">
+            <div class="shot-thumb" data-lightbox-src="assets/dev_01_cradle_isle.png" data-lightbox-title="Cradle Isle — Grounded Beach Landing (UE 5.9 Greybox)">
+              <img src="assets/dev_01_cradle_isle.png" alt="Cradle Isle greybox prototype showing Hero and mounted Sidekick" />
+            </div>
+            <div class="shot-body">
+              <span class="shot-tag">Milestone 01 · Cradle Isle</span>
+              <h3>Rigged Hero &amp; Mounted Sidekick</h3>
+              <p>Live 87-bone Hero mesh with dual-socket Sidekick Wayfinder-Lantern docked on the upper-back bronze harness ring.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-thumb" data-lightbox-src="assets/dev_02_longjump.png" data-lightbox-title="Cradle Isle — Long-Jump & Ground-Projected Drop Shadow">
+              <img src="assets/dev_02_longjump.png" alt="Hero performing a long jump with a ground-projected drop shadow disc" />
+            </div>
+            <div class="shot-body">
+              <span class="shot-tag">Milestone 02 · Platforming Feel</span>
+              <h3>Buffered Jumps &amp; Drop Shadow</h3>
+              <p>0.14s jump buffering, apex hang-time, running crouch-vault long jumps, airborne drop shadow, and 42–68 ms melee hitstop.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-thumb" data-lightbox-src="assets/dev_03_first_vale.png" data-lightbox-title="The First Vale — Mainland Hub 1 & Warp Sanctuary">
+              <img src="assets/dev_03_first_vale.png" alt="The First Vale hub greybox with stand-in villagers and warp sanctuary" />
+            </div>
+            <div class="shot-body">
+              <span class="shot-tag">Milestone 03 · The First Vale</span>
+              <h3>17-Region Overworld &amp; Hub 1</h3>
+              <p>Seamless mainland hub with stand-in villagers, Standing Stone warp sanctuary, Attack Token mobs, and automated bot QA.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Crowdfunding, GitHub Sponsors & Steam Roadmap -->
+    <section id="support" class="section section-limestone">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Crowdfunding &amp; Steam Roadmap</span>
+          <h2 class="section-title">Built Transparently, Funded Without Compromise</h2>
+          <p class="section-lead">Playable feel first, non-dilutive grants next, a free Steam Next Fest demo after that, and a lean digital-first Kickstarter only once players can test the jump themselves.</p>
+        </div>
+
+        <div class="ladder-grid">
+          <div class="ladder-step current">
+            <div class="ladder-stage">Stage 1 · Active Now</div>
+            <h3>Playable Vertical Slice</h3>
+            <p>Polishing <strong>Cradle Isle</strong> + <strong>The First Vale</strong> (~15–25 min demo) and opening closed waitlist testing waves.</p>
+          </div>
+          <div class="ladder-step">
+            <div class="ladder-stage">Stage 2 · Non-Dilutive</div>
+            <h3>Indie Grants First</h3>
+            <p>Applying to <strong>NZ CODE KickStart</strong> and <strong>Epic MegaGrants</strong>—retaining 100% independent IP ownership.</p>
+          </div>
+          <div class="ladder-step">
+            <div class="ladder-stage">Stage 3 · Wishlist Engine</div>
+            <h3>Steam Page &amp; Next Fest</h3>
+            <p>Launching the public Steam page once stylized art lands, followed by a free public demo during <strong>Steam Next Fest</strong>.</p>
+          </div>
+          <div class="ladder-step">
+            <div class="ladder-stage">Stage 4 · Crowdfunding</div>
+            <h3>Digital-First Kickstarter</h3>
+            <p>Lean, margin-safe digital rewards (\$20–\$25 game key, Art &amp; Lore Codex, OST, credits) for PC, Steam Deck &amp; consoles.</p>
+          </div>
+        </div>
+
+        <div class="support-split">
+          <div class="panel-card">
+            <span class="section-eyebrow">Direct Indie Sponsorship</span>
+            <h3 style="font-size:1.5rem;margin-bottom:0.45rem;">Back Development via GitHub Sponsors</h3>
+            <p style="color:var(--umber);margin:0;">Every sponsorship directly supports original character animation, vertical-slice art, and independent audio design—with zero physical shipping bloat.</p>
+
+            <div class="tiers-list">
+              <div class="tier-box">
+                <h4>Vale Wanderer</h4>
+                <p>Monthly patron recognition + devlog progress updates.</p>
+              </div>
+              <div class="tier-box">
+                <h4>Wayfinder Lantern</h4>
+                <p>Closed Vertical Slice playtest wave + name in credits.</p>
+              </div>
+              <div class="tier-box">
+                <h4>Standing Stone Patron</h4>
+                <p>Digital Art &amp; Lore Codex Book + OST + game credits.</p>
+              </div>
+              <div class="tier-box">
+                <h4>First-Age Founder</h4>
+                <p>Custom Standing Stone inscription in <em>The First Vale</em> + beta suite.</p>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+              <a href="https://github.com/sponsors/mr-duyms" class="btn btn-primary" target="_blank" rel="noopener">Sponsor @mr-duyms on GitHub</a>
+              <a href="https://github.com/mr-duyms/Project-Forgotten-Testament/blob/main/SUPPORT.md" class="btn btn-secondary" target="_blank" rel="noopener">Read Full Support Guide</a>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <span class="steam-status-pill">Steamworks Prep In Progress</span>
+            <h3 style="font-size:1.45rem;margin-bottom:0.45rem;">Steam Page &amp; Kickstarter Alerts</h3>
+            <p style="color:var(--umber);margin:0 0 1rem;">
+              We are setting up Steamworks onboarding now and intentionally holding the public <strong>"Coming Soon"</strong> button until our stylized non-greybox screenshots and painted Capsule Key Art are ready—so day-one visitors see the true sunlit First-Age look.
+            </p>
+            <p style="color:var(--umber);margin:0 0 1.25rem;font-size:0.9rem;">
+              Want a direct ping the moment our <strong>Steam Page</strong>, <strong>Free Public Demo</strong>, or <strong>Kickstarter</strong> goes live?
+            </p>
+            <div style="display:flex;flex-direction:column;gap:0.65rem;">
+              <a href="https://github.com/mr-duyms/Project-Forgotten-Testament/issues/new?template=crowdfunding_interest.yml" class="btn btn-teal" target="_blank" rel="noopener">Subscribe to Steam &amp; Kickstarter Alerts</a>
+              <a href="https://github.com/mr-duyms/Project-Forgotten-Testament/discussions" class="btn btn-secondary" target="_blank" rel="noopener">Join GitHub Community Discussions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closed Playtest Waitlist -->
+    <section id="waitlist" class="section">
+      <div class="container waitlist-grid">
+        <div>
+          <span class="section-eyebrow">Playtester Intake</span>
+          <h2 class="section-title">Join the Closed Playtest Waitlist</h2>
+          <p style="color:var(--umber);margin-bottom:1.1rem;">
+            Before we open our Steam Next Fest demo or Kickstarter, we are inviting waves of 3D platformer fans to test <strong>Cradle Isle</strong> and <strong>The First Vale</strong> on Windows PC and Steam Deck.
+          </p>
+          <div class="panel-card" style="padding:1.2rem;background:var(--limestone);">
+            <strong style="display:block;font-family:var(--font-display);font-size:1.05rem;margin-bottom:0.35rem;">What Playtesters Will Receive</strong>
+            <ul style="margin:0;padding-left:1.15rem;color:var(--umber);font-size:0.9rem;display:grid;gap:0.35rem;">
+              <li>Standalone Windows vertical-slice build (no Unreal Editor install required).</li>
+              <li>Built-in controller &amp; camera tuning menu plus instant feel-marker hotkeys.</li>
+              <li>Direct influence on movement feel, camera curves, and character naming.</li>
+            </ul>
+          </div>
+          <p class="waitlist-note" style="margin-top:0.9rem;">
+            Submitting opens a structured GitHub Waitlist ticket on <code>mr-duyms/Project-Forgotten-Testament</code>. Do not enter private email addresses—your GitHub username or optional handle is all we need.
+          </p>
+        </div>
+
+        <form id="waitlist-form" class="waitlist-form">
+          <div class="form-row-2">
+            <div class="field">
+              <label for="wl-platform">Primary Platform / OS</label>
+              <select id="wl-platform" required>
+                <option value="Windows 11 (PC)">Windows 11 (PC)</option>
+                <option value="Windows 10 (PC)">Windows 10 (PC)</option>
+                <option value="Steam Deck / Linux (Proton)">Steam Deck / Linux (Proton)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="wl-controller">Preferred Input</label>
+              <select id="wl-controller" required>
+                <option value="DualSense / PlayStation Controller">DualSense / PlayStation Controller</option>
+                <option value="Xbox / XInput Controller">Xbox / XInput Controller</option>
+                <option value="Mouse & Keyboard">Mouse &amp; Keyboard</option>
+                <option value="Steam Deck Built-in Controls">Steam Deck Built-in Controls</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="wl-gpu">GPU / Hardware Tier</label>
+              <select id="wl-gpu" required>
+                <option value="Mid-Range (RTX 2060 - RTX 3060 / RX 6600)">Mid-Range (RTX 2060–3060 / RX 6600)</option>
+                <option value="High-End (RTX 3070 - RTX 4080+ / RX 7800+)">High-End (RTX 3070–4080+ / RX 7800+)</option>
+                <option value="Entry / Integrated (GTX 1650 / Steam Deck / Iris)">Entry / Steam Deck / Integrated</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="wl-handle">Discord / Handle (Optional)</label>
+              <input id="wl-handle" type="text" placeholder="@username (leave blank for GitHub @ping)" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="wl-favorites">Favorite 3D Platformers &amp; Movement Preferences</label>
+            <input id="wl-favorites" type="text" placeholder="e.g. A Hat in Time, Spyro Reignited, Super Mario Odyssey" />
+          </div>
+
+          <div class="field">
+            <label>Areas You'd Like to Help Test</label>
+            <div class="check-grid">
+              <label class="check-item"><input type="checkbox" name="wl-focus" value="Core movement feel & camera" checked /> Core movement feel &amp; camera</label>
+              <label class="check-item"><input type="checkbox" name="wl-focus" value="Melee combat & Grace Wells" checked /> Melee combat &amp; Grace Wells</label>
+              <label class="check-item"><input type="checkbox" name="wl-focus" value="Lore Codex & dialogue tone" /> Lore Codex &amp; dialogue tone</label>
+              <label class="check-item"><input type="checkbox" name="wl-focus" value="Performance & accessibility" /> Performance &amp; accessibility</label>
+            </div>
+          </div>
+
+          <label class="check-item">
+            <input id="wl-launch-alert" type="checkbox" checked />
+            Also ping me when the Steam Page, Free Public Demo, or Kickstarter launches.
+          </label>
+
+          <button type="submit" class="btn btn-primary">Submit Waitlist Request on GitHub →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Project Forgotten Testament</strong> · © 2026 Joshua Duymel · All Rights Reserved (100% Original Indie IP)
+      </div>
+      <div class="footer-links">
+        <a href="./codex/index.html">Lore Codex</a>
+        <a href="https://github.com/mr-duyms/Project-Forgotten-Testament" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/mr-duyms/Project-Forgotten-Testament/tree/main/knowledge-base" target="_blank" rel="noopener">Knowledge Base</a>
+        <a href="https://github.com/sponsors/mr-duyms" target="_blank" rel="noopener">GitHub Sponsors</a>
+        <a href="https://github.com/mr-duyms/Project-Forgotten-Testament/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-card">
+      <div class="lightbox-top">
+        <span id="lightbox-title">Archival Plate</span>
+        <button id="lightbox-close" class="lightbox-close" type="button">Close ✕</button>
+      </div>
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

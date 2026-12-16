@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website & Devlog
+    url: https://mr-duyms.github.io/Project-Forgotten-Testament/
+    about: Explore the sunlit First-Age world showcase, vertical slice progress, and playtest waitlist.
+  - name: Interactive Online Lore Codex
+    url: https://mr-duyms.github.io/Project-Forgotten-Testament/codex/
+    about: Browse all characters, story beats, biomes, and world lore online.
+  - name: Community Discussions
+    url: https://github.com/mr-duyms/Project-Forgotten-Testament/discussions
+    about: Chat about lore, character naming, platforming mechanics, and pre-Flood mythos.
+  - name: Support Original Indie Development
+    url: https://github.com/sponsors/mr-duyms
+    about: Sponsor Project Forgotten Testament directly via GitHub Sponsors.

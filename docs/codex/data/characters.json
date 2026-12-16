@@ -1,0 +1,792 @@
+[
+  {
+    "id": "char_hero",
+    "name": "Hero",
+    "workingTitle": "The Mute Stoic Older Brother (Stand-in: Hero)",
+    "shortlistNames": [
+      "Flint",
+      "Cole",
+      "Jude",
+      "Bram",
+      "Rook"
+    ],
+    "group": "Core Duo",
+    "archetype": "Silent Stoic Champion / Unshakeable Older Brother",
+    "status": "Locked",
+    "portrait": "../assets/hero_portrait.png",
+    "turnaround": "../assets/hero_turnaround.jpg",
+    "promptRef": "Locked Concept Sheet — Hero (v20 turnaround)",
+    "unlockBeat": "beat_g1_01",
+    "tagline": "Mute in Game 1—the stoic older brother who never gives speeches, just steps forward and does what is right.",
+    "summary": "A lean, sun-weathered young man of the blessed Firstborn bloodline living in The First Vale. In Game 1, Hero is completely mute in dialogue: where his younger brother is bright and talkative and Sidekick never stops running his mouth, Hero communicates through steady eyes, slight eyebrow shifts, quiet nods, and decisive action. He is the older brother who always does what is right without boasting or hesitation—shielding villagers, carrying his brother's handmade lantern-buddy across five perilous biomes, and channeling temporary Grace Wells cleanly through his Firstborn blood.",
+    "visualHooks": "Signature visual design (style anchor for the full cast): 5-head lean athletic V-taper silhouette, vivid sky-blue eyes, swept-back chestnut hair clumps under a rawhide headband, full long swept elf-like ears (pure Firstborn Line) with left bronze ear cuff, burnt-terracotta sleeveless tunic, diagonal leather cross-chest carrier strap with shoulder perch & upper-back hammered-bronze ring, poofy cream trousers, leather shin wraps and open-toed strapped sandals.",
+    "personality": "Stoic, selfless, calm under pressure, quietly expressive in body language. Never sarcastic back at Sidekick—just gives Sidekick a deadpan look or adjusts the lantern's crooked scarf, which makes Sidekick talk twice as fast.",
+    "coreWant": "Bring his spritely younger brother safely home and protect The First Vale without losing his integrity.",
+    "flawOrTension": "Carries every burden silently on his own shoulders; clashes wordlessly with Sidekick when Sidekick wants to judge and bind while Hero refuses to abandon anyone worth saving.",
+    "gameplayRole": "Player character. Run, variable jump, double jump, crouch-walk, roll-jump, classic ledge grab, 2 melee moves + Ground Slam (Bronze Hammer pegged #1), Radiant Light Bolts, 3-hit health + Ancient Life-Herbs, channels temporary Grace Wells.",
+    "voiceProfile": {
+      "vocalType": "Mute in Dialogue (Game 1) — Physical Effort Only",
+      "cadenceAndTone": "Zero spoken words in Game 1. Communicates through crisp breathwork, steady posture, half-nods, and expressive eye/brow acting.",
+      "soundPalette": "Athletic effort grunts (jump, roll-jump, Ground Slam), rhythmic leather-harness creak, open sandals tapping stone, and resonant hammered-bronze bell ring on hammer impacts.",
+      "actingNotes": "Always acts first and stands between danger and the weak without posturing. Sidekick and Love Interest naturally carry the dialogue around his calm presence."
+    },
+    "sampleLines": [
+      "[Silent] Adjusts Sidekick's crooked bronze rim with two fingers, gives a single calm nod, and steps toward the cliff edge.",
+      "[Silent] Plants his Bronze Hammer between a frightened villager and a charging giant—shoulders square, eyes steady.",
+      "[Silent] Sets a fresh Ancient Life-Herb gently on Love Interest's mending bench before turning back toward the causeway."
+    ],
+    "trilogyArc": {
+      "game1": "Mute throughout: crosses Cradle Isle and the 5 biomes by sheer grit and silent moral resolve to save his brother and free The First Vale.",
+      "game2": "Communal stakes: frees villages across the Giant Kingdoms—opening the dramatic choice of staying stoic or breaking his silence once when confronting his corrupted brother.",
+      "game3": "Faith stakes: ascends Watcher's Peak as the world breaks, fighting on pure conviction so the Ark-Builder's remnant can survive the canonical Flood."
+    },
+    "relationships": [
+      {
+        "targetId": "char_sidekick",
+        "label": "Silent Foil & Vocal Partner",
+        "detail": "Hero's stoic silence turns Sidekick into the duo's mouthy narrator and accidental translator; bound together by the boy's lantern."
+      },
+      {
+        "targetId": "char_brother",
+        "label": "Stoic Older Brother -> Rescue Target",
+        "detail": "Quiet anchor to the boy's spritely chatter; carries the kid's handmade lantern every step until he brings him back."
+      },
+      {
+        "targetId": "char_love_interest",
+        "label": "Lifelong Quiet Devotion",
+        "detail": "She reads his slightest glance without a word needed; grounded mutual care in The First Vale."
+      },
+      {
+        "targetId": "char_scribe_prophet",
+        "label": "Steadfast Pupil",
+        "detail": "Listens in attentive silence at Standing Stones as the Scribe-Prophet reveals the coming reckoning."
+      }
+    ],
+    "tags": [
+      "Playable",
+      "Mute (Game 1)",
+      "Stoic",
+      "Firstborn Line",
+      "Locked Art",
+      "Core Duo"
+    ]
+  },
+  {
+    "id": "char_sidekick",
+    "name": "Sidekick",
+    "workingTitle": "Wounded Loyal Watcher in Wayfinder-Lantern (Stand-in: Sidekick)",
+    "shortlistNames": [
+      "Remiel / \"Remy\""
+    ],
+    "group": "Core Duo",
+    "archetype": "Herald, Trickster & Vocal Foil to Mute Hero",
+    "status": "Locked",
+    "portrait": "../assets/sidekick_portrait.png",
+    "turnaround": "../assets/sidekick_turnaround.jpg",
+    "promptRef": "Locked Concept Sheet — Sidekick (v08 turnaround)",
+    "unlockBeat": "beat_g1_01",
+    "tagline": "A proud, sharp-tongued holy Watcher crammed into a village boy's handmade ceramic lantern-buddy—doing all the talking for two.",
+    "summary": "A low-tier loyal celestial Watcher wounded during the sky-binding raid. Falling to earth as his spark scattered, he dived into a salvaged ancient Watcher Wayfinder-Lantern that Hero's younger brother had cobbled together with carved cedar limbs and a scrap of teal scarf. Because Hero is mute in Game 1, Sidekick naturally becomes the duo's nonstop vocal foil, lore commentator, and bruised-ego mascot—constantly reacting to Hero's silent stubbornness while supplying angelic light and temporary Divine Grace bursts.",
+    "visualHooks": "Compact cream-alabaster ceramic & thin hammered-bronze Wayfinder-Lantern torso with swirling turquoise-gold front/back core, swept bronze wing-ears, glowing golden lantern eyes behind bronze rings, 1-bone hinged ceramic jaw seam, knotted deep-teal cloth scarf, short carved cedar-wood limbs and cute pointed bronze-tipped shoes; magnetically snaps onto Hero's upper-back bronze ring and hops onto his shoulder perch for banter.",
+    "personality": "Mouthy, theatrical, dignified-in-his-own-head, secretly terrified of dimming out. Talks twice as fast whenever Hero just stares at him silently.",
+    "coreWant": "In Game 1: bind the Escaped Watcher and reclaim his full angelic stature. Across the trilogy: learns that loyalty to Hero outweighs his own glory.",
+    "flawOrTension": "By nature he is wired to judge and bind fallen powers; Hero is wired to save people. That tension mirrors—and contrasts—the Fading Watcher's selfish clinging to Grace.",
+    "gameplayRole": "Clips to Hero's back (`Socket_SidekickBack`) during platforming/combat and perches on Hero's shoulder (`Socket_SidekickShoulder`) for banter. Channels collected Divine Grace for temporary angelic gate-bursts (no permanent upgrade tree). Senses nearby Grace & Watcher Relics.",
+    "voiceProfile": {
+      "vocalType": "Crisp Theatrical Mid-Tenor (Lantern-Resonant)",
+      "cadenceAndTone": "Fast, witty, wounded-dignity bravado—sounds like an annoyed celestial officer crammed inside a teapot.",
+      "soundPalette": "Subtle warm hollow-ceramic chamber resonance on his voice, faint crystal-chime hum when Divine Grace surges, and a tiny wooden-hinge jaw click when he snaps shut.",
+      "actingNotes": "Carries both sides of conversations with mute Hero ('Oh, don't give me the silent eyebrow—we are NOT jumping across molten bronze!'). Drops the comedy instantly when confronting Watchers or the Scribe-Prophet."
+    },
+    "sampleLines": [
+      "I walked the cloud-battlements of the firmament, and now I have wooden knees and a dish-rag scarf. Stop nodding like that—we are NOT jumping over lava!",
+      "Look at that Fading fool—hoarding stolen Grace like a damp candle afraid of the breeze. Real Grace is given, not bottled.",
+      "Wait... your little brother really carved these wing-ears? Okay, fine. Don't scratch the glaze."
+    ],
+    "trilogyArc": {
+      "game1": "Resents the cobbled lantern body, narrates/argues beside mute Hero, and pushes toward the Fading Watcher solely to finish his binding mandate.",
+      "game2": "Faces the corrupted brother who literally built his body; begins softening his strict angel's verdict as Hero refuses to give up.",
+      "game3": "Twist & choice: even when able to shed the lantern-buddy and return to full celestial form, he chooses to stay inside the boy's vessel beside Hero."
+    },
+    "relationships": [
+      {
+        "targetId": "char_hero",
+        "label": "Vocal Foil & Anchoring Partner",
+        "detail": "Fills the silence around mute Hero with sharp banter; slowly learns mercy and patience from watching Hero act."
+      },
+      {
+        "targetId": "char_fallen_watcher_g1",
+        "label": "Bitter Mirror / Duty Target",
+        "detail": "Former comrade-in-sky-watches turned covenant-breaker. Sidekick spent his own spark in duty; the Fading Watcher steals Grace out of fear."
+      },
+      {
+        "targetId": "char_brother",
+        "label": "Creator of His Vessel",
+        "detail": "Lives inside the exact lantern-buddy the boy cobbled together—giving their Game 2 confrontation devastating weight."
+      },
+      {
+        "targetId": "char_scribe_prophet",
+        "label": "Reverent Respect",
+        "detail": "One of the very few mortals Sidekick stops mouthing off around; immediately snaps into formal angelic courtesy."
+      }
+    ],
+    "tags": [
+      "Playable Support",
+      "Loyal Watcher",
+      "Locked Art",
+      "Core Duo"
+    ]
+  },
+  {
+    "id": "char_love_interest",
+    "name": "Love Interest",
+    "workingTitle": "Village Herbalist & Relic-Mender ('Girl Next Door')",
+    "shortlistNames": [],
+    "group": "The First Vale",
+    "archetype": "The Heart & Grounded Village Helper",
+    "status": "Draft",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Concept Phase — Love Interest (in production following Hero style anchor)",
+    "unlockBeat": "beat_g1_02",
+    "tagline": "Warm, capable village herbalist whose medium-pointed Firstborn heritage lets her mend Watcher Relics and read mute Hero without a single word.",
+    "summary": "The Oldest Elder's granddaughter and the warm heart of The First Vale. Carrying partial Firstborn heritage—shown by her medium, gently pointed ears—she can safely handle, clean, and mend Watcher Relics without Watcher taint. Because Hero has been her quiet neighbour since childhood, she understands his silent nods, scowls, and stoic gestures effortlessly, carrying gentle one-sided warmth at her mending bench while tending the Ancient Life-Herb beds alongside the Loyal Fairy-Kin.",
+    "visualHooks": "5-head stylized pseudo-human proportions, warm sun-kissed freckled cheeks, expressive hazel eyes, medium-length gently pointed elfin ears (shorter than Hero's long swept Firstborn ears, marking partial blessed heritage), thick chestnut braid tied with a linen ribbon, sage-olive and cream mid-calf woven dress beneath an asymmetric terracotta work apron, rolled sleeves, stitched leather herb satchel at her hip, open-toed strapped leather sandals.",
+    "personality": "Warm, observant, gently teasing, practically minded. Reads mute Hero effortlessly—packing extra Life-Herbs before he even asks, noticing hairline cracks in Sidekick's glaze, and keeping the village steady while everyone else panics.",
+    "coreWant": "Keep the people of The First Vale alive and whole, and bring Hero and his brother back safely to the life they built together.",
+    "flawOrTension": "Hides her own fear behind endless busywork in the garden and workshop; refuses to beg Hero to stay even when every biome grows more dangerous.",
+    "gameplayRole": "Hub helper & Codex heart in The First Vale: tends the village Life-Herb beds (hub healing/refill), uses her partial blessed-bloodline resilience to clean and mend recovered Watcher Relics (in-game Knowledge unlocks), and provides warm between-biome dialogue.",
+    "voiceProfile": {
+      "vocalType": "Warm Grounded Low-Alto",
+      "cadenceAndTone": "Unhurried, melodic, gently teasing—speaks with quiet confidence and natural affection, comfortable filling silence without rushing.",
+      "soundPalette": "Crisp rustle of dried Life-Herbs, soft clink of small bronze mending pliers and ceramic bowls.",
+      "actingNotes": "Never talks down to Hero's silence; treats a half-second glance from him like a full answer."
+    },
+    "sampleLines": [
+      "Don't give me that stubborn look—you've got basalt dust behind your ears again. Hold still while I tuck fresh Life-Herbs into your belt.",
+      "Your brother left half my cedar pegs crooked when he made this little lantern's feet... Don't break them, little angel, I'm not carving another pair.",
+      "You don't have to promise out loud. Just come back when the ridge clears."
+    ],
+    "trilogyArc": {
+      "game1": "Anchors The First Vale hub: tends Life-Herbs, helps decode Watcher Relics, and spots the first signs of the Fading Watcher's Grace-draining sickness in the soil.",
+      "game2": "Travels with the displaced Vale remnant as giant kingdoms expand; becomes Hero's emotional compass when facing his corrupted brother.",
+      "game3": "Helps prepare the remnant household alongside the Ark-Builder, embodying everything Hero fights to preserve even knowing he cannot board the Ark himself."
+    },
+    "relationships": [
+      {
+        "targetId": "char_hero",
+        "label": "Mutual Quiet Devotion",
+        "detail": "Reads mute Hero effortlessly; represents the ordinary, good home worth fighting for."
+      },
+      {
+        "targetId": "char_brother",
+        "label": "Big-Sister Bench Mentor",
+        "detail": "Taught the spritely boy how to bind wood and linen cleanly; misses his constant chatter at her table."
+      },
+      {
+        "targetId": "char_oldest_elder",
+        "label": "Granddaughter & Caretaker",
+        "detail": "Runs the daily work of the Vale beside her ancient grandfather."
+      },
+      {
+        "targetId": "char_loyal_fairy_lead",
+        "label": "Garden Partner",
+        "detail": "Tends the Ancient Life-Herb beds together with The Garden Sprite."
+      },
+      {
+        "targetId": "char_sidekick",
+        "label": "Amused Seamstress & Repairer",
+        "detail": "Treats the haughty celestial officer like a precious chipped teacup—to Sidekick's flustered annoyance."
+      }
+    ],
+    "tags": [
+      "Hub Helper",
+      "Love Interest",
+      "The First Vale",
+      "Medium Ears"
+    ]
+  },
+  {
+    "id": "char_scribe_prophet",
+    "name": "The Scribe-Prophet",
+    "workingTitle": "The Wandering Seer ('The Wizard', Seventh Firstborn Sage)",
+    "shortlistNames": [],
+    "group": "Mentors & Prophets",
+    "archetype": "The 'Wizard' / Ageless Cosmic Lore Mentor",
+    "status": "Draft",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Held until Hero style is locked — ageless vigorous traveler silhouette (distinct from Oldest Elder), bronze scroll-case, cedar walking rod",
+    "unlockBeat": "beat_g1_04",
+    "tagline": "Ageless wandering scribe who walks the high ridges between worlds, reading the stars, the felled cedars, and the Watchers' doom.",
+    "summary": "Our story's true 'Wizard' archetype—deliberately NOT a second creaky old bearded grandpa alongside the Oldest Elder. Though centuries old, he appears tall, lean, and quietly vigorous in his prime, carrying sealed bronze scroll-cylinders across mountain ridges. Walking closely with the Creator before the Watchers fell, he appears unexpectedly at Standing Stones whenever Hero crosses major biome thresholds to reveal the truth of Fading Grace, the Firstborn ear-line, and the prophetic Giant Trees.",
+    "visualHooks": "Tall, lean, ageless Firstborn figure (prime vigor, silver-streaked dark hair bound cleanly behind full long swept elf-like ears so he contrasts sharply with the white-bearded Oldest Elder), deep amber eyes reflecting starlight, travel-stained cream and indigo woven mantle trimmed with thin celestial bronze runes, bronze scroll-tube slung across his back, simple carved cedar walking rod.",
+    "personality": "Calm, piercing, warmly cryptic, never preachy. Speaks sparingly in memorable images—trees, waters, and lanterns—and shares a silent mutual understanding with mute Hero.",
+    "coreWant": "Prepare the Firstborn remnant for the coming reckoning and witness honestly between Heaven and Earth.",
+    "flawOrTension": "Knows far more of the trilogy's ending (and the coming Flood) than Hero can bear to hear in Game 1, forcing him to reveal truth only as Hero is ready to walk it.",
+    "gameplayRole": "Appears at key biome Standing Stones / story turns (`Giant Cedar Woods`, `Frost Ridge`, `Cloud Spire` aftermath). Unlocks deep Codex lore entries, activates major Spirit Trials, and foreshadows Game 2 & 3.",
+    "voiceProfile": {
+      "vocalType": "Ageless Resonant Baritone",
+      "cadenceAndTone": "Measured, crystal-clear, unhurried—zero frailty or grandpa creak. Every sentence lands like stone set into mortar.",
+      "soundPalette": "Faint open-wind stillness around his voice, gentle parchment-and-bronze scroll clink, soft cedar-staff tap on Standing Stones.",
+      "actingNotes": "Respects Hero's silence completely—answers Hero's steady gaze directly rather than waiting for chatter."
+    },
+    "sampleLines": [
+      "A Watcher who forsakes his post trades eternal light for borrowed sparks. Now he scrapes the valleys like a thief in his own ruin.",
+      "Count the cedar stumps, young runner. Every giant axe-blow brings the waters closer to the ridge.",
+      "Peace, small lantern-bearer. Keep your eye on the boy's heart, not merely the sky-criminal you were sent to bind."
+    ],
+    "trilogyArc": {
+      "game1": "Guides Hero past the outer biomes, reveals why the Fading Watcher is draining Grace, and hints at the greater Watchers above.",
+      "game2": "Interprets the giants' dream of the felled garden (the last tree with three shoots) as a prophecy beat.",
+      "game3": "Delivers final counsel before being taken up as the Ark-Builder seals the remnant household."
+    },
+    "relationships": [
+      {
+        "targetId": "char_hero",
+        "label": "Cosmic Mentor ('The Wizard')",
+        "detail": "Respects Hero's quiet resolve; turns Hero's rescue quest into true understanding of the world."
+      },
+      {
+        "targetId": "char_sidekick",
+        "label": "Known by Heaven",
+        "detail": "Knows Sidekick's true angelic name and rank; makes the loudmouth lantern go dead silent with respect."
+      },
+      {
+        "targetId": "char_oldest_elder",
+        "label": "Ageless Ancestral Kin",
+        "detail": "Contrasts visually and vocally with the Elder; the Elder trusts every word the Scribe sends."
+      },
+      {
+        "targetId": "char_fallen_watcher_g1",
+        "label": "Dreaded Witness",
+        "detail": "Once carried heaven's sentence to the rebel Watchers; the Fading Watcher fears his ink more than any hammer."
+      }
+    ],
+    "tags": [
+      "Mentor",
+      "Wizard Archetype",
+      "Ageless",
+      "Firstborn Line"
+    ]
+  },
+  {
+    "id": "char_oldest_elder",
+    "name": "The Oldest Elder",
+    "workingTitle": "Keeper of The First Vale (Ancient Patriarch)",
+    "shortlistNames": [],
+    "group": "The First Vale",
+    "archetype": "Hub Sage & Practical Quest-Giver",
+    "status": "Draft",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Held until Hero style is locked — weathered kindly grandfather elder, long silver forked braid, Firstborn tunic",
+    "unlockBeat": "beat_g1_02",
+    "tagline": "Centuries-old keeper of The First Vale who remembers when the Giant Cedars still touched the clouds.",
+    "summary": "Grandfather to Love Interest and revered elder of The First Vale. Where the Scribe-Prophet is the ageless, vigorous wandering 'wizard', the Oldest Elder is unmistakably the warm, creaky, grandfatherly hub anchor—seated by the village hearth or overlooking the cove pier. Bearing the full long ears of the pure Firstborn bloodline and having eaten of the Ancient Life-Herbs for centuries, he carries living memory of the peaceful First Age and briefs Hero on each Open Corridor.",
+    "visualHooks": "Broad-shouldered despite great age, long silver-white hair and forked braid tucked into a hammered-bronze clasp, warm wrinkled smile, full long swept elf-like ears, layered sage-and-ochre woven elder robes, sturdy sandals.",
+    "personality": "Gentle, steady, deeply protective of the village's remaining youth. Speaks with earthy humour, grandfatherly warmth, and quiet sorrow for how much of the valley has been lost.",
+    "coreWant": "See The First Vale survive the giant raids and pass its memory safely to the next generation.",
+    "flawOrTension": "Too old to climb the Open Corridors himself; carries heavy guilt that the Vale's youths must fight giant-kin.",
+    "gameplayRole": "Primary hub quest-giver in The First Vale: briefs Hero on each newly unlocked biome corridor, tracks Divine Grace gate thresholds, and provides practical village history.",
+    "voiceProfile": {
+      "vocalType": "Warm Gravelly Elder Baritone",
+      "cadenceAndTone": "Lived-in, creaky, fireside storytelling rhythm—gentle chuckles mixed with weathered sorrow.",
+      "soundPalette": "Crackling hearth warmth, quiet wooden-chair creak, deep slow sighs.",
+      "actingNotes": "Distinctly older and warmer than the ageless Scribe-Prophet; talks easily to mute Hero like a proud grandfather."
+    },
+    "sampleLines": [
+      "I walked beneath those cedars when they were saplings taller than your cottage. Don't let Arvad turn the last grove into forge-ash.",
+      "Take the path past the Sunken Pillars first. The water's calmer there, and your strange little passenger needs time to trust your footing.",
+      "The Scribe passed through three winters ago with salt in his cloak. He told me a storm was coming—not rain, not yet, just the shadow before it."
+    ],
+    "trilogyArc": {
+      "game1": "Hub anchor and quest-giver in The First Vale; coordinates the search for Hero's brother.",
+      "game2": "Guides the surviving villagers as giant kingdoms press inward.",
+      "game3": "Passes peacefully just before the Flood waters rise."
+    },
+    "relationships": [
+      {
+        "targetId": "char_love_interest",
+        "label": "Grandfather",
+        "detail": "Relies on her steadiness to run the village's daily care while he tends counsel and lore."
+      },
+      {
+        "targetId": "char_hero",
+        "label": "Surrogate Grandfather & Quest-Giver",
+        "detail": "Treats Hero and his brother like his own grandchildren; sends Hero out with clear regional objectives."
+      },
+      {
+        "targetId": "char_scribe_prophet",
+        "label": "Ancient Lineage",
+        "detail": "Carries the Scribe's old warnings in memory and trusts his prophetic counsel completely."
+      }
+    ],
+    "tags": [
+      "Hub Quest-Giver",
+      "Firstborn Line",
+      "The First Vale"
+    ]
+  },
+  {
+    "id": "char_fallen_watcher_g1",
+    "name": "The Fading Watcher",
+    "workingTitle": "The Escaped Fallen Watcher (Game 1 Main Antagonist)",
+    "shortlistNames": [],
+    "group": "Antagonists",
+    "archetype": "The Shadow — Desperate Fallen Celestial Losing His Grace",
+    "status": "Draft",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Held until Hero style is locked — cracked dark-bronze & tarnished-marble tall Watcher with flickering violet-amber dying halo",
+    "unlockBeat": "beat_g1_01",
+    "tagline": "An escaped rebel Watcher whose Creator-given Grace is draining away—driving him to strip the valleys and forge evil Mockery-Spawn.",
+    "summary": "The one fallen Watcher who broke free during the sky-binding raid and crashed above The First Vale. By breaking the heavenly covenant and mingling with earthly mortals, he severed himself from the Creator's light: his once-radiant celestial Grace is visibly leaking away like embers turning to cold ash. Terrified of becoming mortal dust or being sealed beneath the stones, he clings to stolen power. Every Corrupted Fairy-Kin and Bronze Automaton Suit in the biomes scavenges Divine Grace and Watcher Relics for his dimming core—while he and his lieutenant The Forge-Herald sculpt evil Mockery-Spawn to mock the Creator, and abduct Hero's spritely younger brother for his Firstborn bloodline and tinkering gift to build a forbidden Grace-Siphon.",
+    "visualHooks": "Tall, gaunt, formerly regal celestial silhouette: weathered dark-obsidian robes over cracked, tarnished hammered-bronze and fractured white marble plates, a flickering asymmetrical half-dimmed halo of violet-amber sparks, hollow luminous eyes that flare bright whenever he siphons Grace.",
+    "personality": "Aristocratic, frantic beneath cold poise, self-pitying, spiteful toward the Creator's design, and manipulative. Rattled by Hero's unblinking stoic silence—because you cannot intimidate or flatter someone who refuses to argue.",
+    "coreWant": "Halt his fading Grace at any cost and finish his permanent Grace-Siphon inside The Cloud Spire before heaven's wardens find him again.",
+    "flawOrTension": "Cannot comprehend that Grace only stays alive when freely received and spent in service—the harder he hoards and mocks it, the faster it corrupts into ash.",
+    "gameplayRole": "Game 1 overarching mastermind & Cloud Spire climax boss (alongside Arvad). Drives both enemy families: commands Corrupted Fairy-Kin scavengers and creates evil Mockery-Spawn (Tier 1 Mockery-Wretches & Tier 2 Defiler-Idols).",
+    "voiceProfile": {
+      "vocalType": "Fraying Celestial Bass-Baritone",
+      "cadenceAndTone": "Starts with smooth, aristocratic cathedral resonance—then dries out, cracks, and turns frantic/raspy whenever his Grace dims or Hero refuses to flinch.",
+      "soundPalette": "Low hollow bell harmonic underneath his voice that glitches into crackling ember-static when he loses composure.",
+      "actingNotes": "Direct contrast to Sidekick: grandiose and desperate instead of scrappy and honest."
+    },
+    "sampleLines": [
+      "Do you know what it feels like to remember the chorus of stars—and watch your own hands cool into heavy clay?",
+      "Every stray spark in these valleys belongs to me! Unleash the Mockery-Spawn, stoke the Ember Crags, and keep the Firstborn boy at the workbench.",
+      "Nothing to say, little mute runner? Good. Watch your brother's craft light my throne instead."
+    ],
+    "trilogyArc": {
+      "game1": "Primary villain: loses Grace -> raids the Vale -> harvests Relics & Grace via Corrupted Fairy-Kin -> forges evil Mockery-Spawn -> twists the brother's craft -> defeated/bound at The Cloud Spire.",
+      "game2": "His leftover Grace-Siphon experiments and lingering corruption help shape the younger brother's rise in the Giant Kingdoms.",
+      "game3": "Serves as a chilling cautionary omen for what the greater fallen chiefs unleash on the world."
+    },
+    "relationships": [
+      {
+        "targetId": "char_sidekick",
+        "label": "Sky-Raid Adversary & Moral Foil",
+        "detail": "Fought Sidekick in the sky raid; proves the polar opposite thesis on Grace (hoard vs. give)."
+      },
+      {
+        "targetId": "char_brother",
+        "label": "Captor & Corrupter",
+        "detail": "Targets the boy's Firstborn bloodline and bronze-tinkering talent to construct a Grace-Siphon."
+      },
+      {
+        "targetId": "char_forge_herald",
+        "label": "Chief Sculptor & Lieutenant",
+        "detail": "Delegates the Ember Crags molds, Mockery-Spawn forging, and day-to-day corruption of the boy."
+      },
+      {
+        "targetId": "char_arvad",
+        "label": "Master Over Giant Muscle",
+        "detail": "Uses Arvad's giant raiders to harvest cedars, forge bronze suits, and terrorize The First Vale."
+      },
+      {
+        "targetId": "char_hero",
+        "label": "Unnerving Mute Adversary",
+        "detail": "Grows steadily more rattled by Hero's silent, unstoppable advance up Watcher's Peak."
+      }
+    ],
+    "tags": [
+      "Game 1 Main Antagonist",
+      "Fading Grace Lore",
+      "Mockery-Spawn Creator"
+    ]
+  },
+  {
+    "id": "char_brother",
+    "name": "Hero's Younger Brother",
+    "workingTitle": "The Spritely Kidnapped Tinkerer -> Future Antagonist",
+    "shortlistNames": [],
+    "group": "Core Duo",
+    "archetype": "Spritely Youth / Heart-Turned-Shadow (Game 1 Rescue -> Game 2 Villain)",
+    "status": "Draft",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Concept Phase — Younger Brother (in production following Hero style anchor)",
+    "unlockBeat": "beat_g1_01",
+    "tagline": "Bright, spritely, fast-talking 12-year-old tinkerer who cobbled Sidekick's lantern-buddy—whose sudden silence after the raid drives all of Game 1.",
+    "summary": "The lively, spritely younger counterweight to his stoic mute older brother. Before the sky raid, he salvaged a dead ancient Watcher Wayfinder-Lantern on Cradle Isle and cheerfully cobbled cedarwood limbs, funny wing-ears, and a scrap of his own deep-teal scarf onto it—chattering a mile a minute while Hero calmly kept him from falling off cliffs. That exuberant life makes his kidnapping hit hard: the Fading Watcher senses his pure Firstborn bloodline and instinctive Magic-Tech gift, and steals him away to tune a forbidden Grace-Siphon. Whispered to by the Forge-Herald, the boy's bright pride slowly twists into Game 2's main antagonist.",
+    "visualHooks": "Game 1: 4.3-head lean boy, tousled sandy-blonde hair clumps, bright curious eyes, full long swept elf-like ears, cream-and-ochre tunic, bronze pendant, open-toed sandals (originally wore the deep-teal scarf whose scrap is knotted on Sidekick). Game 2 preview: taller, dark tarnished bronze Watcher plates, faint violet-gold eyes.",
+    "personality": "Game 1 Act I: Spritely, bubbly, impatient, talks over everyone when excited about a gadget, adores his quiet big brother even while teasing him. Act IV & Game 2: Guarded, bitter, convinced his own brilliance finally matters more than staying in Hero's shadow.",
+    "coreWant": "To be strong and brilliant enough that nobody ever treats him like 'the little kid who needs rescuing' again.",
+    "flawOrTension": "Spritely pride in making anything work leaves him wide open to the Watchers' flattery and forbidden craft.",
+    "gameplayRole": "Game 1: Lively tutorial buddy on Cradle Isle (helps test the lantern before the raid), then the personal rescue objective driving all 5 biomes. Game 2: Major boss and ideological antagonist who recognizes his own childhood lantern-buddy on Hero's back.",
+    "voiceProfile": {
+      "vocalType": "Bright Youthful Tenor (Act I) -> Sharp Guarded Teen (Act IV / Game 2)",
+      "cadenceAndTone": "Act I: Rapid, breathless, spritely enthusiasm—interrupting himself mid-thought while Hero just watches calmly. Act IV / Game 2: Slower, colder, crisp precision echoing Watcher cadence so players hear the corruption.",
+      "soundPalette": "Clattering bronze trinkets in pockets, quick scurrying sandals; later heavy tarnished-bronze gauntlet hum.",
+      "actingNotes": "His warmth and nonstop chatter on Cradle Isle is the emotional baseline that makes his absence hurt across the rest of Game 1."
+    },
+    "sampleLines": [
+      "Come on, slowpoke! Look—when I tie my teal scarf around the neck seam, the whole Wayfinder balances on one ring! Say it's awesome—okay, a nod counts!",
+      "Wait till I show the Elder I fixed an ancient Watcher beacon before lunch! Race you to the standing stone!",
+      "(Frost Ridge Act IV) Stop following me! You never talked, you just hovered! They showed me how the bronze really sings!"
+    ],
+    "trilogyArc": {
+      "game1": "Spritely companion on Cradle Isle; kidnapped by Arvad's raiders; glimpsed colder and changing on Frost Ridge; slips away during The Cloud Spire climax.",
+      "game2": "Returns older and armored as a/the main antagonist in the Giant Kingdoms—leading to the gut-punch recognition of Sidekick's lantern body.",
+      "game3": "Redemption vs. tragic fall TBD (tracked in Open Questions #18)."
+    },
+    "relationships": [
+      {
+        "targetId": "char_hero",
+        "label": "Spritely Little Brother -> Rival",
+        "detail": "Chattered effortlessly around mute Hero's quiet steadiness; his absence creates Game 1's emotional ache."
+      },
+      {
+        "targetId": "char_sidekick",
+        "label": "Maker of His Vessel",
+        "detail": "Built the exact body Sidekick inhabits; gives Sidekick a direct emotional bridge to the boy in Game 2."
+      },
+      {
+        "targetId": "char_fallen_watcher_g1",
+        "label": "Captor & Corrupter",
+        "detail": "Exploits the boy's Firstborn bloodline and tinkering gift to build a Grace-Siphon."
+      },
+      {
+        "targetId": "char_forge_herald",
+        "label": "Poisons His Pride",
+        "detail": "Flatters the boy's workshop genius in the Ember Crags to turn him away from The First Vale."
+      },
+      {
+        "targetId": "char_love_interest",
+        "label": "Favourite Pest at the Workbench",
+        "detail": "Always raiding her mending table for bronze wire, wax, and linen scraps."
+      }
+    ],
+    "tags": [
+      "Spritely",
+      "Rescue Target",
+      "Game 2 Antagonist",
+      "Firstborn Line"
+    ]
+  },
+  {
+    "id": "char_arvad",
+    "name": "Arvad the Cedar-Breaker",
+    "workingTitle": "Nephilim Giant King of Hermon's Foot",
+    "shortlistNames": [],
+    "group": "Antagonists",
+    "archetype": "Physical Enforcer / Brute Giant King",
+    "status": "Draft",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Held until Hero style is locked — towering stylized Nephilim giant king with cedar-log club & cast-bronze gauntlets",
+    "unlockBeat": "beat_g1_02",
+    "tagline": "Towering Nephilim warlord felling the ancient Giant Cedar Woods to stoke the Fading Watcher's bronze forges.",
+    "summary": "A towering, arrogant giant-king of Watcher bloodline who rules Hermon's Foot and answers to the Fading Watcher's promises of endless strength. While his celestial master schemes in The Cloud Spire, Arvad leads the raid on The First Vale, abducts Hero's younger brother, and strips the Giant Cedar Woods to fuel the Ember Crags bronze-suit forges.",
+    "visualHooks": "Massive stylized 8-foot+ Nephilim proportions, heavy carved-bronze shoulder pauldrons and gauntlets over shaggy giant pelts, a felled ancient cedar trunk bound in bronze rings wielded like a maul, glowing ember-amber runes seared into his belt.",
+    "personality": "Boisterous, territorial, sneeringly contemptuous of 'little Firstborn mice'. Loves the sound of crashing timber and breaking stone.",
+    "coreWant": "Expand his giant stronghold and claim the Watcher's promised invincibility.",
+    "flawOrTension": "Heavy, predictable momentum—classic platformer boss flaw where Hero turns Arvad's own earth-shaking slams and bronze hazards against him.",
+    "gameplayRole": "Early intimidating villain presence in Act I raid & Giant Cedar Woods; Tier 4 Regional Giant King boss guarding the approach / first phase of the endgame.",
+    "voiceProfile": {
+      "vocalType": "Booming Chest-Rattling Low Bass",
+      "cadenceAndTone": "Rowdy, arrogant, thunderous pauses between booming boasts—loves hearing himself echo off canyon walls.",
+      "soundPalette": "Splintering cedar timber, heavy bronze-gauntlet thuds, deep earth-tremor sub-bass on footsteps.",
+      "actingNotes": "Loud physical bully contrast against the sleek, whisper-cold Forge-Herald and fraying Fading Watcher."
+    },
+    "sampleLines": [
+      "Timber falls, little folk scatter! That's the law of the Foot!",
+      "My sky-lord promised me armor that never cracks—and all it costs is a valley of weeds and one clever Firstborn whelp."
+    ],
+    "trilogyArc": {
+      "game1": "Primary giant-king muscle; raid leader and endgame boss.",
+      "game2": "His defeat exposes the wider league of Giant Kingdoms (Nahash, Barrow Queen, Tubal-Dor).",
+      "game3": "Remembered as the first giant crown to fall before the waters rise."
+    },
+    "relationships": [
+      {
+        "targetId": "char_fallen_watcher_g1",
+        "label": "Enforcer / Bargain Servant",
+        "detail": "Does the dirty work of felling trees and raiding villages in exchange for Watcher bronze-craft."
+      },
+      {
+        "targetId": "char_hero",
+        "label": "David-and-Goliath Rival",
+        "detail": "Physical titan whom Hero defeats with agility, timing, and Ground Slam openings rather than brute size."
+      }
+    ],
+    "tags": [
+      "Giant King",
+      "Tier 4 Boss",
+      "Nephilim"
+    ]
+  },
+  {
+    "id": "char_village_scout",
+    "name": "The Cove Warden",
+    "workingTitle": "Keeper of the Causeway & Spirit Trials (Refined Scout)",
+    "shortlistNames": [],
+    "group": "The First Vale",
+    "archetype": "Wry Hub Watchman & Minigame Host",
+    "status": "Proposal",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Proposal — wiry normal-eared coastal watchman with reed cap and signal horn at Cradle Isle pier",
+    "unlockBeat": "beat_g1_03",
+    "tagline": "Dry, superstitious, normal-eared causeway watchman who exaggerates giant sightings—and runs timed Standing Stone Spirit Trials.",
+    "summary": "Audit refinement from 'generic slapstick coward': rather than competing with Sidekick's loud comedy, the Cove Warden is a wry, superstitious, normal-eared local watchman stationed by the Cradle Isle causeway. Unable to touch raw Watcher Relics himself, he keeps meticulous charcoal watch-charts, spins tall coastal yarns with deadpan pride, and dares Hero to beat his fastest Standing Stone Spirit Trial times to keep the valley's runners sharp.",
+    "visualHooks": "Compact wiry pseudo-human with normal, smaller ears (ordinary valley folk), weathered sea-cloak, feathered reed watch-cap, charcoal tally-board, curved wooden signal horn, rolled leggings and sandals.",
+    "personality": "Wry, superstitious, dry-humoured, surprisingly reliable when it counts. Refuses to admit he climbed a cedar during the raid ('elevated reconnaissance'), yet maps every hidden cliff shortcut in the valley.",
+    "coreWant": "Keep watch over the cove pier without stepping inside giant smashing range, and see someone finally beat his old Spirit Trial record.",
+    "flawOrTension": "Covers ordinary mortal fear of giants and Watchers behind tall tales and superstitious charms.",
+    "gameplayRole": "Hub host for optional **Spirit Trials** (timed special-stage platforming sprints through Standing Stones) and secret-route hints; guards the causeway pier.",
+    "voiceProfile": {
+      "vocalType": "Dry Nasal Coastal-Watchman Baritone",
+      "cadenceAndTone": "Clipped, skeptical, deadpan storytelling rhythm—sounds like an old harbour lookout muttering weather omens.",
+      "soundPalette": "Hollow wooden signal-horn tap, flapping reed-cap, scratch of charcoal on slate.",
+      "actingNotes": "Dry understatement balances Sidekick's flashy theatricality so the two bicker hilariously without stepping on each other."
+    },
+    "sampleLines": [
+      "Wasn't hiding in the olive press—I had the high vantage! Now listen: touch that Standing Stone before the surf drops and I'll let you claim the Relic I spotted first.",
+      "Wait... does your ceramic backpack glare at people? Tell it the tide's turning and I don't take orders from crockery."
+    ],
+    "trilogyArc": {
+      "game1": "Wry hub watchman and Spirit Trial challenge host in The First Vale.",
+      "game2": "Steers displaced villagers along hidden coastal goat-trails during giant invasions.",
+      "game3": "Proves his watch-maps genuinely save lives when lowland roads break."
+    },
+    "relationships": [
+      {
+        "targetId": "char_sidekick",
+        "label": "Dry vs. Theatrical Rivals",
+        "detail": "His deadpan skepticism drives proud Sidekick straight up the wall."
+      },
+      {
+        "targetId": "char_hero",
+        "label": "Causeway Watchman & Trial Host",
+        "detail": "Respects silent Hero's speed and keeps track of every Spirit Trial record."
+      }
+    ],
+    "tags": [
+      "Proposal",
+      "Normal Ears",
+      "Spirit Trials",
+      "The First Vale"
+    ]
+  },
+  {
+    "id": "char_relic_trader",
+    "name": "The Earth-Spirit Relic Collector",
+    "workingTitle": "Friendly Gnome Tinker (Curio Trader)",
+    "shortlistNames": [],
+    "group": "The First Vale",
+    "archetype": "Eccentric Collector & Currency Sink",
+    "status": "Proposal",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Proposal — small mossy earth-elemental gnome trader camped at the cove stone wall",
+    "unlockBeat": "beat_g1_03",
+    "tagline": "A mole-eyed earth-spirit gnome displaced by Watcher mining who trades floating Watcher Relics for restored village shrines and Lore Tablets.",
+    "summary": "Honoring the GDD lore that gnomes remain genuine world creatures (after dropping the gnome sidekick idea), this harmless, pebble-skinned earth elemental popped up out of the deep soil beneath The First Vale after the Fading Watcher's minions began tearing up ancient rock seams. Obsessed with polishing ancient bronze and returning stolen celestial scraps to quiet stone rest, he gladly swaps Hero's collected **Watcher Relics** for village restorations, Spirit Trial keys, and deep Codex Lore Tablets—keeping the economy lean with zero bloated weapon trees.",
+    "visualHooks": "Knee-high earthy moss-and-basalt gnome with glowing warm amber pebble eyes, chunky mossy stone hat-ridge, tiny woven reed pack brimming with salvaged bronze rings and polished pebbles.",
+    "personality": "Whispery, fussy, delighted by neat stacks of bronze and horrified by noisy hammers. Calls sky-beings 'the loud shiny ones'.",
+    "coreWant": "Quiet the deep earth by gathering loose Watcher Relics out of monster paws and burying or cataloguing them cleanly.",
+    "flawOrTension": "Deeply suspicious of all Watchers—including Sidekick—until Hero proves his Relics were freed, not stolen.",
+    "gameplayRole": "Clean common-currency sink in The First Vale: trades **Watcher Relics** for Codex Lore Tablets, hub visual restorations, and optional Spirit Trial unlocks (no crates, no weapon upgrade trees).",
+    "voiceProfile": {
+      "vocalType": "Dry Pebbled Subterranean Whisper-Grumble",
+      "cadenceAndTone": "Rapid, fussy, tactile—clicks his tongue over dirty bronze and chuckles like shifting gravel when happy.",
+      "soundPalette": "Tiny metallic chime-taps of stacked bronze medallions, soft scraping pebble footsteps, mossy rustle.",
+      "actingNotes": "Adorably fussy and grounded—loves Hero's silence ('finally, someone who doesn't shout near sleeping stone')."
+    },
+    "sampleLines": [
+      "Clink-tink in the grass... noisy little shadow-imps dropping good bronze everywhere! Bring the rings to me, quiet tall-ears.",
+      "Hmm. A sky-spark inside cedarwood? Loud... yet the stone likes your silent friend. Trade thirty Relics and I'll uncover the Old Cedar Tablet."
+    ],
+    "trilogyArc": {
+      "game1": "Hub Relic trader & lore tablet keeper in The First Vale.",
+      "game2": "Warns Hero of the deep earth groaning beneath the Iron King's mines.",
+      "game3": "Retreats into the deep caverns as the fountains of the deep prepare to break."
+    },
+    "relationships": [
+      {
+        "targetId": "char_hero",
+        "label": "Respectful Trade Partner",
+        "detail": "Appreciates Hero's mute stillness; swaps Watcher Relics for Lore Tablets and Spirit Trial unlocks."
+      },
+      {
+        "targetId": "char_love_interest",
+        "label": "Garden Neighbour",
+        "detail": "Secretly loosens soil around her Ancient Life-Herb beds before dawn."
+      }
+    ],
+    "tags": [
+      "Proposal",
+      "World Creature",
+      "Relic Trader",
+      "Zero Upgrade Tree"
+    ]
+  },
+  {
+    "id": "char_ark_builder",
+    "name": "The Ark-Builder",
+    "workingTitle": "The Remnant Shipwright",
+    "shortlistNames": [],
+    "group": "Trilogy",
+    "archetype": "Righteous Steward of the Remnant",
+    "status": "Draft",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Trilogy cast — enters properly in Game 2, central in Game 3",
+    "unlockBeat": "beat_g3_arc",
+    "tagline": "Quiet long-eared shipwright of the blessed Firstborn line building an impossible vessel far inland to carry the world's surviving remnant through the Flood.",
+    "summary": "Only whispered of in distant traveller rumours during Game 1, the Ark-Builder steps onstage from Game 2 onward and becomes the quiet emotional center of Game 3. Carrying the full long ears of the Firstborn covenant line while giants mock him for shaping giant cypress planks miles from the sea, he works in steady obedience—providing the canonical Flood ending's bittersweet anchor as Hero gives everything to buy the remnant household time to reach the Ark.",
+    "visualHooks": "Broad-shouldered craftsman of the blessed Firstborn line with full long swept ears, pitch-stained hands, cedar-and-linen work tunic, calm unshakeable eyes.",
+    "personality": "Patient, unshakeable, grief-filled yet hopeful. Never boasts; answers mockery with another measured timber joint.",
+    "coreWant": "Finish the vessel and gather the remnant household before the waters break.",
+    "flawOrTension": "Carries the agonizing weight of knowing how few will listen or board before the door closes.",
+    "gameplayRole": "Game 1 lore whisper; Game 2 regional ally; Game 3 central story hub & canonical ending anchor.",
+    "voiceProfile": {
+      "vocalType": "Calm Deep Craftsman Baritone",
+      "cadenceAndTone": "Steady, unhurried, measured—words land like clean adze strokes into seasoned cedar.",
+      "soundPalette": "Rhythmic wood-plane rasp, heavy cedar timber knock, distant rising wind.",
+      "actingNotes": "Shares Hero's quiet moral backbone; the two immediately understand each other."
+    },
+    "sampleLines": [
+      "(Game 2/3) Build on dry ground, they laugh. Wait until the cedars are gone and the sky remembers what it held back."
+    ],
+    "trilogyArc": {
+      "game1": "Foreshadowed in the Scribe-Prophet's scrolls and the Oldest Elder's tales.",
+      "game2": "Introduces the giant-tree prophecy beat (the one tree with three shoots) as he begins gathering timber.",
+      "game3": "Boards the Ark with his small remnant household while Hero, Sidekick, and the old world meet the Flood."
+    },
+    "relationships": [
+      {
+        "targetId": "char_scribe_prophet",
+        "label": "Descendant & Prophetic Heir",
+        "detail": "Acts directly on the Scribe-Prophet's warnings about the coming judgement."
+      },
+      {
+        "targetId": "char_hero",
+        "label": "Ally in the Final Hour",
+        "detail": "Relies on Hero and Sidekick to hold back the final Watcher assault so the remnant can board."
+      }
+    ],
+    "tags": [
+      "Trilogy",
+      "Firstborn Line",
+      "Canonical Ending"
+    ]
+  },
+  {
+    "id": "char_forge_herald",
+    "name": "The Forge-Herald",
+    "workingTitle": "Sculptor of Mockery-Spawn (Mid-Game Antagonist Lieutenant)",
+    "shortlistNames": [],
+    "group": "Antagonists",
+    "archetype": "Cruel Artisan / Recurring Mid-Game Rival",
+    "status": "Proposal",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Proposal — sleek dark-bronze lesser fallen Watcher with glowing violet chisel-wand; waits for Hero style lock",
+    "unlockBeat": "beat_g1_06",
+    "tagline": "A spiteful fallen Watcher artisan running the Ember Crags molds—sculpting evil Mockery-Spawn and poisoning the younger brother's pride.",
+    "summary": "Added in cast audit to give Game 1 a sharp, recurring mid-game villain voice across Acts II–III before The Cloud Spire climax. While Arvad brings brute giant muscle and the Fading Watcher broods high above, the Forge-Herald oversees the molten bronze molds of The Ember Crags. He directly carves the evil Mockery-Spawn out of blackened basalt and spoiled Grace to insult the Creator, taunts Hero's mute endurance, and flatters Hero's spritely younger brother into believing Watcher craft is superior to village life.",
+    "visualHooks": "Slender, needle-sharp tarnished-bronze Watcher silhouette, dark basalt mantle, glowing violet rune-chisel held like a baton, cold violet slit-eyes behind an angular half-mask.",
+    "personality": "Vain, sneering, artistically cruel. Treats creation like clumsy clay meant to be mocked and reshaped—and treats Hero's mute loyalty as boring peasant stubbornness.",
+    "coreWant": "Prove fallen Watcher craft outshines the Creator's design by perfecting the Grace-Siphon and breaking the Firstborn boy's heart.",
+    "flawOrTension": "Obsessed with cruel spectacle; underestimates quiet endurance until Hero shatters his Defiler-Idols.",
+    "gameplayRole": "Recurring mid-game antagonist presence and Ember Crags Lesser Fallen Watcher mini-boss; explains who physically builds the Mockery-Spawn and mentors the brother's corruption.",
+    "voiceProfile": {
+      "vocalType": "Sleek Mocking Whisper-Tenor",
+      "cadenceAndTone": "Silky, condescending, razor-sharp—savours every syllable like an arrogant sculptor critiquing inferior work.",
+      "soundPalette": "Cold bronze-bell shimmer, molten rune-hiss, sharp obsidian chisel-scrape.",
+      "actingNotes": "Polar opposite of mute Hero: sleek verbal venom trying to provoke Hero into breaking silence."
+    },
+    "sampleLines": [
+      "Look closely, silent little mud-born! Stone wings, crooked halos—so much cleaner than your Creator's messy feathers, don't you think?",
+      "Your little brother actually listens when shown real art. Come down into the Ember Crags and watch him outgrow you."
+    ],
+    "trilogyArc": {
+      "game1": "Mid-game lieutenant and Ember Crags mini-boss; sculpts Mockery-Spawn and grooms the brother for the Grace-Siphon.",
+      "game2": "If defeated/banished in Game 1, his corrupted workshop doctrines linger in the brother's new Giant Kingdom arsenal.",
+      "game3": "Outclassed once the great fallen chiefs descend."
+    },
+    "relationships": [
+      {
+        "targetId": "char_fallen_watcher_g1",
+        "label": "Master & Patron",
+        "detail": "Runs the Ember Crags foundries and feeds stolen Grace upward to The Cloud Spire."
+      },
+      {
+        "targetId": "char_brother",
+        "label": "Flattering Corrupter",
+        "detail": "Uses craft-praise to turn the boy's spritely inventiveness toward Watcher pride."
+      },
+      {
+        "targetId": "char_hero",
+        "label": "Mocking Rival",
+        "detail": "Relentlessly taunts Hero's silence and humility during Acts II–III."
+      }
+    ],
+    "tags": [
+      "Proposal",
+      "Mid-Game Villain",
+      "Mockery-Spawn Sculptor"
+    ]
+  },
+  {
+    "id": "char_loyal_fairy_lead",
+    "name": "The Garden Sprite",
+    "workingTitle": "Named Loyal Fairy-Kin Guide",
+    "shortlistNames": [],
+    "group": "The First Vale",
+    "archetype": "Tandem Foil / Non-Verbal Helper Critter",
+    "status": "Proposal",
+    "portrait": null,
+    "turnaround": null,
+    "promptRef": "Proposal — Loyal Fairy-Kin design with a delicate golden-dew sash",
+    "unlockBeat": "beat_g1_02",
+    "tagline": "A bright, faithful Loyal Fairy-Kin fluttering beside Love Interest's Ancient Life-Herbs—making the fall of her corrupted cousins hit home.",
+    "summary": "Added in cast audit to give the Tandem Fairy-Kin an immediate emotional face in The First Vale. This tiny, bright ivory-and-emerald Loyal Fairy-Kin darts cheerfully around Love Interest's Ancient Life-Herb terraces, pats Sidekick's wing-ears curiously, and guides mute Hero toward hidden Spirit Lights or Standing Stones. Having one memorable loyal fairy-kin at home makes encountering the dark, wing-stubbed Corrupted Fairy-Kin out in the biomes unmistakably tragic and personal.",
+    "visualHooks": "Knee-high bright ivory-cream and spring-emerald Loyal Fairy-Kin with whole glowing petal-moth wings, warm turquoise oval eyes, and a tiny woven linen thread tied gently around one wrist.",
+    "personality": "Curious, playful, fiercely affectionate toward Love Interest and Hero; puffs up indignantly whenever Sidekick complains.",
+    "coreWant": "Keep the Vale's Ancient Life-Herbs blooming and lead Hero safely toward hidden Spirit Lights.",
+    "flawOrTension": "Terrified of the Fading Watcher's amber-violet corruption; trembles when Hero returns smelling of Ember Crags ash.",
+    "gameplayRole": "Hub ambient helper at Love Interest's garden and optional guide chiming near Standing Stones and hidden Spirit Lights.",
+    "voiceProfile": {
+      "vocalType": "Non-Verbal Musical Chimes & Wing-Flutter Trills",
+      "cadenceAndTone": "Expressive high crystal-bell chirps and rapid fluttering bursts—bright rising fifths when excited, trembling low chime near corruption.",
+      "soundPalette": "Warm dew-drop bell harmonics, soft papery moth-wing flutter, tiny happy gasp-chimes.",
+      "actingNotes": "Pairs effortlessly with mute Hero through pure animation & musical audio cues—never speaks English."
+    },
+    "sampleLines": [
+      "[Chime-trill] Hovers two inches from Sidekick's golden eyes, tilts her head, and taps his wooden nose with a tiny dew-drop.",
+      "[Alarmed low chime] Flutters anxiously behind Love Interest's apron whenever dark Watcher ash drifts down from the ridge."
+    ],
+    "trilogyArc": {
+      "game1": "Hub heart-sprite in The First Vale grounding the Loyal vs. Corrupted Fairy-Kin contrast.",
+      "game2": "Stays beside Love Interest with the Vale remnant as giant borders close in.",
+      "game3": "Follows the surviving Life-Herb seeds aboard the remnant shelter."
+    },
+    "relationships": [
+      {
+        "targetId": "char_love_interest",
+        "label": "Garden Companion",
+        "detail": "Helps tend the Ancient Life-Herb beds every morning."
+      },
+      {
+        "targetId": "char_hero",
+        "label": "Mute Kindred Spirit",
+        "detail": "Instantly trusts quiet Hero and perches near his hammer when he rests in the Vale."
+      },
+      {
+        "targetId": "char_sidekick",
+        "label": "Tiny Curiosity Rival",
+        "detail": "Treats Sidekick like a giant singing glow-bug, leaving him exasperated."
+      }
+    ],
+    "tags": [
+      "Proposal",
+      "Loyal Fairy-Kin",
+      "Non-Verbal",
+      "The First Vale"
+    ]
+  }
+]
