@@ -32,20 +32,58 @@
     },
   };
 
-  // Mobile Menu
+  // Lightbox & Mobile Menu State
   const menuToggle = document.getElementById("menu-toggle");
   const mobileDrawer = document.getElementById("mobile-drawer");
+  const navBackdrop = document.getElementById("nav-backdrop");
+  const lightbox = document.getElementById("lightbox");
+  let mobileMenuOpen = false;
+
+  function syncBodyScrollLock() {
+    const lbOpen = lightbox ? lightbox.classList.contains("open") : false;
+    document.body.style.overflow = mobileMenuOpen || lbOpen ? "hidden" : "";
+  }
+
+  function setMobileMenuOpen(open, { returnFocus = false } = {}) {
+    if (!menuToggle || !mobileDrawer) return;
+    mobileMenuOpen = Boolean(open);
+    mobileDrawer.classList.toggle("open", mobileMenuOpen);
+    menuToggle.classList.toggle("is-open", mobileMenuOpen);
+    menuToggle.setAttribute("aria-expanded", String(mobileMenuOpen));
+    menuToggle.setAttribute(
+      "aria-label",
+      mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+    if (navBackdrop) {
+      navBackdrop.hidden = !mobileMenuOpen;
+    }
+    syncBodyScrollLock();
+    if (!mobileMenuOpen && returnFocus) {
+      menuToggle.focus();
+    }
+  }
+
   if (menuToggle && mobileDrawer) {
     menuToggle.addEventListener("click", () => {
-      const open = mobileDrawer.classList.toggle("open");
-      menuToggle.setAttribute("aria-expanded", String(open));
+      setMobileMenuOpen(!mobileMenuOpen);
     });
+    if (navBackdrop) {
+      navBackdrop.addEventListener("click", () => setMobileMenuOpen(false));
+    }
     mobileDrawer.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        mobileDrawer.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-      });
+      link.addEventListener("click", () => setMobileMenuOpen(false));
     });
+    const desktopMq = window.matchMedia("(min-width: 861px)");
+    const handleDesktopChange = (e) => {
+      if (e.matches && mobileMenuOpen) {
+        setMobileMenuOpen(false);
+      }
+    };
+    if (desktopMq.addEventListener) {
+      desktopMq.addEventListener("change", handleDesktopChange);
+    } else if (desktopMq.addListener) {
+      desktopMq.addListener(handleDesktopChange);
+    }
   }
 
   // Character Plate Switcher
@@ -70,7 +108,6 @@
   });
 
   // Lightbox
-  const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
   const lightboxTitle = document.getElementById("lightbox-title");
   const lightboxClose = document.getElementById("lightbox-close");
@@ -80,11 +117,13 @@
     lightboxImg.alt = title;
     lightboxTitle.textContent = title;
     lightbox.classList.add("open");
+    syncBodyScrollLock();
   }
 
   function closeLightbox() {
     lightbox.classList.remove("open");
     lightboxImg.src = "";
+    syncBodyScrollLock();
   }
 
   if (plateStage) {
@@ -114,7 +153,12 @@
     });
   }
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeLightbox();
+    if (e.key !== "Escape") return;
+    if (lightbox && lightbox.classList.contains("open")) {
+      closeLightbox();
+    } else if (mobileMenuOpen) {
+      setMobileMenuOpen(false, { returnFocus: true });
+    }
   });
 
   // Load Codex JSON Data for World Atlas & Live Counts

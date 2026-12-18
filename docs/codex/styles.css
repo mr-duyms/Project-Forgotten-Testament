@@ -39,6 +39,7 @@ html, body {
   color: var(--ink);
   font-family: var(--font-body);
   line-height: 1.55;
+  overflow-x: clip;
 }
 
 .subbar {
@@ -753,6 +754,54 @@ html, body {
   .browser-pane {
     border-right: none;
     border-bottom: 1px solid var(--border-subtle);
+  }
+}
+
+@media (max-width: 760px) {
+  .subbar-inner {
+    padding: 8px 14px;
+    gap: 6px;
+  }
+
+  .topbar {
+    position: static;
+    padding: 12px 14px;
+    gap: 10px;
+  }
+
+  .topbar-controls {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .search-wrap {
+    width: 100%;
+  }
+
+  .search-wrap input {
+    width: 100%;
+    min-width: 0;
+    min-height: 40px;
+  }
+
+  .nav-rail {
+    padding: 10px 12px;
+    gap: 6px;
+  }
+
+  .nav-item {
+    min-height: 40px;
+    font-size: 0.84rem;
+  }
+
+  .browser-pane,
+  .detail-pane {
+    padding: 14px 14px 28px;
+  }
+
+  .detail-header {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 
